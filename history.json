@@ -1,6 +1,11 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-09",
+      "file": "data_2026-12-09.json",
+      "totalCustomers": 11019
+    },
+    {
       "date": "2026-11-12",
       "file": "data_2026-11-12.json",
       "totalCustomers": 10934
@@ -115,5 +120,5 @@
       "nearUpgrade": 550
     }
   ],
-  "lastUpdated": "2026-11-12"
+  "lastUpdated": "2026-12-09"
 }
